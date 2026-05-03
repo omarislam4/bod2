@@ -1,24 +1,21 @@
-// ⚠️ IMPORTANT: DO NOT DELETE OR REPLACE THIS CONFIG
-// This is the existing Firebase project for "Birth Of Dream"
-// All data (tasks, members, spaces, folders) is stored in this project
+// src/firebase.ts
 
-import { initializeApp, getApps } from 'firebase/app';
-import { getFirestore } from 'firebase/firestore';
-import { getAuth } from 'firebase/auth';
+import { initializeApp } from "firebase/app";
+import { getFirestore } from "firebase/firestore";
+import { getAuth } from "firebase/auth";
 
-// Existing Firebase configuration — keep as-is
 const firebaseConfig = {
-  apiKey: "AIzaSyCOgKEtKkVtNBPW8kG1vbMq2kKMLxzpQ_I",
-  authDomain: "birth-of-dream-c6c04.firebaseapp.com",
-  projectId: "birth-of-dream-c6c04",
-  storageBucket: "birth-of-dream-c6c04.appspot.com",
-  messagingSenderId: "209124906176",
-  appId: "1:209124906176:web:8a4b2c3d5e6f7a8b9c0d1e"
+  apiKey: "AIzaSyDnyNmiFFdvJHWJydZ4K61z0FKEPfj-Fpc",
+  authDomain: "birth-21c5c.firebaseapp.com",
+  projectId: "birth-21c5c",
+  storageBucket: "birth-21c5c.firebasestorage.app",
+  messagingSenderId: "444980894945",
+  appId: "1:444980894945:web:f936d483a89632d665aba0",
+  measurementId: "G-QNVE5DFKEB"
 };
 
-// Initialize Firebase (avoid duplicate initialization)
-const app = getApps().length === 0 ? initializeApp(firebaseConfig) : getApps()[0];
+const app = initializeApp(firebaseConfig);
 
+// 🔥 دول أهم سطرين
 export const db = getFirestore(app);
 export const auth = getAuth(app);
-export default app;
